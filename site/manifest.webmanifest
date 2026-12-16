@@ -1,0 +1,10 @@
+{
+  "name": "Aditya Siddharth Jyoti",
+  "short_name": "Aditya Jyoti",
+  "description": "AI engineer, founder and security researcher.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1620",
+  "theme_color": "#0d1620",
+  "icons": [{ "src": "/assets/favicon.png", "sizes": "512x512", "type": "image/png" }]
+}
